@@ -1,0 +1,1556 @@
+[
+  {
+    "includedSession": false,
+    "created": "2026-09-10T20:49:11.397Z",
+    "createdBy": "Import",
+    "lastModified": "2026-09-10T20:49:11.397Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "53051d07-3729-482a-b8ef-530edbaf2d97",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "Registration",
+    "code": "NET1001",
+    "category": {
+      "id": "012d1d1a-8b2d-4b68-9f72-dd5efafd1a22",
+      "name": "Networking"
+    },
+    "type": {
+      "id": "53051d07-3729-482a-b8ef-530edbaf2d97",
+      "code": "NET1001",
+      "name": "Session"
+    },
+    "start": "2027-02-23T21:00:00.000Z",
+    "end": "2027-02-24T03:00:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-10T20:49:11.397Z",
+    "createdBy": "Import",
+    "lastModified": "2026-09-10T20:49:11.397Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "b5f9ac8e-a346-47ca-9242-9c893ce0f89a",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "Welcome Happy Hour",
+    "code": "NET1002",
+    "category": {
+      "id": "012d1d1a-8b2d-4b68-9f72-dd5efafd1a22",
+      "name": "Networking"
+    },
+    "type": {
+      "id": "b5f9ac8e-a346-47ca-9242-9c893ce0f89a",
+      "code": "NET1002",
+      "name": "Session"
+    },
+    "start": "2027-02-24T01:00:00.000Z",
+    "end": "2027-02-24T03:00:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-10T20:49:11.397Z",
+    "createdBy": "Import",
+    "lastModified": "2026-09-10T20:49:11.397Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "a5061c06-5fe8-435f-8c80-25c5560988cb",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "Registration",
+    "code": "NET1003",
+    "category": {
+      "id": "012d1d1a-8b2d-4b68-9f72-dd5efafd1a22",
+      "name": "Networking"
+    },
+    "type": {
+      "id": "a5061c06-5fe8-435f-8c80-25c5560988cb",
+      "code": "NET1003",
+      "name": "Session"
+    },
+    "start": "2027-02-24T15:00:00.000Z",
+    "end": "2027-02-25T02:00:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-15T19:35:33.213Z",
+    "createdBy": "megan.murray@liveramp.com",
+    "lastModified": "2026-09-15T19:35:47.357Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "5eb7b286-4444-4736-9d8c-3aa080ea007b",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "Grab and Go Breakfast",
+    "code": "NET1014",
+    "category": {
+      "id": "06a72d78-a632-4a4e-89bc-4efa0ca39c64",
+      "name": "Meal"
+    },
+    "type": {
+      "id": "5eb7b286-4444-4736-9d8c-3aa080ea007b",
+      "code": "NET1014",
+      "name": "Session"
+    },
+    "start": "2027-02-24T15:30:00.000Z",
+    "end": "2027-02-24T17:00:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-15T19:27:16.380Z",
+    "createdBy": "megan.murray@liveramp.com",
+    "lastModified": "2026-11-13T18:56:03.873Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "7f1c5be2-9d13-44c0-80df-5d64f4319185",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "Keynote",
+    "code": "KEY1001",
+    "category": {
+      "id": "2130c9b6-8dd6-4335-b04b-7947442ecfe1",
+      "name": "Keynote"
+    },
+    "type": {
+      "id": "7f1c5be2-9d13-44c0-80df-5d64f4319185",
+      "code": "KEY1001",
+      "name": "Session"
+    },
+    "start": "2027-02-24T16:30:00.000Z",
+    "end": "2027-02-24T18:00:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-10T20:49:11.397Z",
+    "createdBy": "Import",
+    "lastModified": "2026-09-10T20:49:11.397Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "c1fdec08-91a5-4fa3-96a5-04e12a5e38dd",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "Break",
+    "code": "NET1004",
+    "category": {
+      "id": "012d1d1a-8b2d-4b68-9f72-dd5efafd1a22",
+      "name": "Networking"
+    },
+    "type": {
+      "id": "c1fdec08-91a5-4fa3-96a5-04e12a5e38dd",
+      "code": "NET1004",
+      "name": "Session"
+    },
+    "start": "2027-02-24T18:00:00.000Z",
+    "end": "2027-02-24T18:30:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-10T20:49:11.397Z",
+    "createdBy": "Import",
+    "lastModified": "2026-09-18T16:41:22.343Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "1bbc9902-0169-46bf-b1fd-4581d2e88cda",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "When Good Strategy Gets Stuck: Breaking Internal Barriers to Data Collaboration",
+    "code": "IMAG1001",
+    "category": {
+      "id": "b2297616-c9ec-4e7e-a6b1-ef1cdce47863",
+      "name": "Imagine"
+    },
+    "type": {
+      "id": "1bbc9902-0169-46bf-b1fd-4581d2e88cda",
+      "code": "IMAG1001",
+      "name": "Session"
+    },
+    "start": "2027-02-24T18:30:00.000Z",
+    "end": "2027-02-24T19:00:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-10T20:49:11.397Z",
+    "createdBy": "Import",
+    "lastModified": "2026-12-16T21:12:00.013Z",
+    "lastModifiedBy": "jason.chai@streamlinevents.com",
+    "id": "28ed9e75-41fa-41eb-9528-186667e48d23",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "Zero-Movement Identity: Power End-to-End Audience Workflows in the Cloud",
+    "code": "BUILD1001",
+    "category": {
+      "id": "c86a2d6a-4b46-4a64-9cc4-433ebe3b4a62",
+      "name": "Build"
+    },
+    "type": {
+      "id": "28ed9e75-41fa-41eb-9528-186667e48d23",
+      "code": "BUILD1001",
+      "name": "Session"
+    },
+    "description": "<div class=\"ag87-crtemvc-hsbk\"><div class=\"css-vsf5of\"><p class=\"carina-rte-public-DraftStyleDefault-block\">As cloud-native data strategies mature, enterprises are increasingly seeking ways to execute complex identity and audience workflows directly where their data resides. See how LiveRamp natively integrates into cloud platforms, enabling identity resolution, audience modeling, and segment building directly within your environment. Discover how eliminating data movement accelerates time-to-value, strengthens data governance, and streamlines seamless activation across the martech ecosystem.</p></div></div>",
+    "start": "2027-02-24T18:30:00.000Z",
+    "end": "2027-02-24T19:00:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-10T20:49:11.397Z",
+    "createdBy": "Import",
+    "lastModified": "2026-09-18T16:36:49.240Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "d395aaa8-d6d7-4c24-8f47-efef55a66131",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "Assistants vs. Agents: What’s the Difference and How Marketers Are Putting Them Into Practice",
+    "code": "CREATE1001",
+    "category": {
+      "id": "72f6cede-46f0-452a-87d0-99e489b06cd8",
+      "name": "Create"
+    },
+    "type": {
+      "id": "d395aaa8-d6d7-4c24-8f47-efef55a66131",
+      "code": "CREATE1001",
+      "name": "Session"
+    },
+    "start": "2027-02-24T18:30:00.000Z",
+    "end": "2027-02-24T19:00:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-10T20:49:11.397Z",
+    "createdBy": "Import",
+    "lastModified": "2026-09-18T16:41:49.587Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "300bfeb1-eb36-44b2-b977-a8b76506feec",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "Innovation, Democratized: How AI Puts Enterprise Personalization Within Every Brand’s Reach",
+    "code": "IMAG1002",
+    "category": {
+      "id": "b2297616-c9ec-4e7e-a6b1-ef1cdce47863",
+      "name": "Imagine"
+    },
+    "type": {
+      "id": "300bfeb1-eb36-44b2-b977-a8b76506feec",
+      "code": "IMAG1002",
+      "name": "Session"
+    },
+    "start": "2027-02-24T19:30:00.000Z",
+    "end": "2027-02-24T20:00:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-10T20:49:11.397Z",
+    "createdBy": "Import",
+    "lastModified": "2026-09-18T16:37:13.840Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "397c181d-4fdd-4d04-9b86-1e46bd89e0e6",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "Incrementality in Action: Get Always-On Proof That Earns Your Media Budget Back",
+    "code": "CREATE1002",
+    "category": {
+      "id": "72f6cede-46f0-452a-87d0-99e489b06cd8",
+      "name": "Create"
+    },
+    "type": {
+      "id": "397c181d-4fdd-4d04-9b86-1e46bd89e0e6",
+      "code": "CREATE1002",
+      "name": "Session"
+    },
+    "start": "2027-02-24T19:30:00.000Z",
+    "end": "2027-02-24T20:00:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-10T20:49:11.397Z",
+    "createdBy": "Import",
+    "lastModified": "2026-11-05T17:45:15.880Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "4b6255db-461f-4498-a182-7c2646e1d2f1",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "The Agentic Planning Starter Kit: Find the Right AI-Powered Media Use Cases for Your Business",
+    "code": "BUILD1002",
+    "category": {
+      "id": "c86a2d6a-4b46-4a64-9cc4-433ebe3b4a62",
+      "name": "Build"
+    },
+    "type": {
+      "id": "4b6255db-461f-4498-a182-7c2646e1d2f1",
+      "code": "BUILD1002",
+      "name": "Session"
+    },
+    "description": "<div class=\"ag87-crtemvc-hsbk\"><div class=\"css-vsf5of\"><p class=\"carina-rte-public-DraftStyleDefault-block\">Agents are rapidly evolving media planning from a manual, static strategy into dynamic, real-time execution. LiveRamp’s Model Context Protocol (MCP) servers leverage our trusted identity resolution, clean room, and data governance controls to establish the critical interoperability layer for agents to securely query and act on customer data. Learn how LiveRamp MCP servers empower specialized, agentic planning workflows that responsibly bridge audience discovery, cross-channel modeling, and instant activation.</p></div></div>",
+    "start": "2027-02-24T19:30:00.000Z",
+    "end": "2027-02-24T20:00:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-10T20:49:11.397Z",
+    "createdBy": "Import",
+    "lastModified": "2026-09-15T19:37:28.057Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "7b8db042-f82a-4e8c-b356-7ddfa14004eb",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "RampPups",
+    "code": "NET1007",
+    "category": {
+      "id": "012d1d1a-8b2d-4b68-9f72-dd5efafd1a22",
+      "name": "Networking"
+    },
+    "type": {
+      "id": "7b8db042-f82a-4e8c-b356-7ddfa14004eb",
+      "code": "NET1007",
+      "name": "Session"
+    },
+    "start": "2027-02-24T20:00:00.000Z",
+    "end": "2027-02-24T23:00:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-10T20:49:11.397Z",
+    "createdBy": "Import",
+    "lastModified": "2026-09-10T20:49:11.397Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "dc118d15-bf15-4a7a-a6b0-9989d7dbf8fa",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "Lunch",
+    "code": "NET1006",
+    "category": {
+      "id": "06a72d78-a632-4a4e-89bc-4efa0ca39c64",
+      "name": "Meal"
+    },
+    "type": {
+      "id": "dc118d15-bf15-4a7a-a6b0-9989d7dbf8fa",
+      "code": "NET1006",
+      "name": "Session"
+    },
+    "start": "2027-02-24T20:00:00.000Z",
+    "end": "2027-02-24T21:30:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-10T20:49:11.397Z",
+    "createdBy": "Import",
+    "lastModified": "2026-11-05T17:45:54.637Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "742f2b2a-ed7d-4716-bc04-39167e93b710",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "The Signal Engine: Streamline Data for CAPI, Measurement, and Agentic Optimization",
+    "code": "BUILD1003",
+    "category": {
+      "id": "c86a2d6a-4b46-4a64-9cc4-433ebe3b4a62",
+      "name": "Build"
+    },
+    "type": {
+      "id": "742f2b2a-ed7d-4716-bc04-39167e93b710",
+      "code": "BUILD1003",
+      "name": "Session"
+    },
+    "description": "<div class=\"ag87-crtemvc-hsbk\"><div class=\"css-vsf5of\"><p class=\"carina-rte-public-DraftStyleDefault-block\">As signal loss reshapes modern marketing, enterprise growth hinges on consolidating disparate data streams into a single, actionable intelligence layer. The LiveRamp Signal Hub continuously ingests and unifies web events, online conversion data, offline sales transactions, and third-party data partner signals into a consolidated view. See how to unify these high-intent signals upstream to seamlessly power Conversion API (CAPI) and event-based optimizations, feed closed-loop measurement frameworks, and supply real-time context to agents for automated optimization.</p></div></div>",
+    "start": "2027-02-24T21:00:00.000Z",
+    "end": "2027-02-24T21:30:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-10T20:49:11.397Z",
+    "createdBy": "Import",
+    "lastModified": "2026-09-18T16:37:51.953Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "99fd2c35-e3f9-4e14-9fda-7d7c83a55d2e",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "Know Them or Lose Them: Creating a Holistic Consumer View in a Fragmented World",
+    "code": "CREATE1003",
+    "category": {
+      "id": "72f6cede-46f0-452a-87d0-99e489b06cd8",
+      "name": "Create"
+    },
+    "type": {
+      "id": "99fd2c35-e3f9-4e14-9fda-7d7c83a55d2e",
+      "code": "CREATE1003",
+      "name": "Session"
+    },
+    "start": "2027-02-24T21:00:00.000Z",
+    "end": "2027-02-24T21:30:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-10T20:49:11.397Z",
+    "createdBy": "Import",
+    "lastModified": "2026-09-18T16:42:14.797Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "eee2ea0e-eafc-489b-9cf8-4cc384b23aef",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "Don’t Build on Sand: How Brands Are Using Their Identity Foundation to Drive AI-Powered Growth",
+    "code": "IMAG1003",
+    "category": {
+      "id": "b2297616-c9ec-4e7e-a6b1-ef1cdce47863",
+      "name": "Imagine"
+    },
+    "type": {
+      "id": "eee2ea0e-eafc-489b-9cf8-4cc384b23aef",
+      "code": "IMAG1003",
+      "name": "Session"
+    },
+    "start": "2027-02-24T21:00:00.000Z",
+    "end": "2027-02-24T21:30:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-10T20:49:11.397Z",
+    "createdBy": "Import",
+    "lastModified": "2026-09-18T16:42:40.553Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "13f50bfe-c9df-42f8-85f3-7920ef978ae6",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "When Agents Do the Shopping: Getting Your Marketing Stack Ready for Agentic Commerce",
+    "code": "IMAG1004",
+    "category": {
+      "id": "b2297616-c9ec-4e7e-a6b1-ef1cdce47863",
+      "name": "Imagine"
+    },
+    "type": {
+      "id": "13f50bfe-c9df-42f8-85f3-7920ef978ae6",
+      "code": "IMAG1004",
+      "name": "Session"
+    },
+    "start": "2027-02-24T22:00:00.000Z",
+    "end": "2027-02-24T22:30:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-10T20:49:11.397Z",
+    "createdBy": "Import",
+    "lastModified": "2026-09-18T16:38:18.197Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "22bf0234-bfc5-490e-afb3-7419a3b6297b",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "Beyond the Conversion: Use Signals to Optimize for What Really Grows Your Business",
+    "code": "CREATE1004",
+    "category": {
+      "id": "72f6cede-46f0-452a-87d0-99e489b06cd8",
+      "name": "Create"
+    },
+    "type": {
+      "id": "22bf0234-bfc5-490e-afb3-7419a3b6297b",
+      "code": "CREATE1004",
+      "name": "Session"
+    },
+    "start": "2027-02-24T22:00:00.000Z",
+    "end": "2027-02-24T22:30:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-10T20:49:11.397Z",
+    "createdBy": "Import",
+    "lastModified": "2026-11-05T17:46:40.787Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "52e4c66c-a25b-4fe0-baa2-69816ad07622",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "Upstream Activation: Master 1st-, 2nd-, and 3rd-Party Audience Planning with LiveRamp",
+    "code": "BUILD1004",
+    "category": {
+      "id": "c86a2d6a-4b46-4a64-9cc4-433ebe3b4a62",
+      "name": "Build"
+    },
+    "type": {
+      "id": "52e4c66c-a25b-4fe0-baa2-69816ad07622",
+      "code": "BUILD1004",
+      "name": "Session"
+    },
+    "description": "<div class=\"ag87-crtemvc-hsbk\"><div class=\"css-vsf5of\"><p class=\"carina-rte-public-DraftStyleDefault-block\">Still losing time to fragmented audience workflows and testing downstream setups platform by platform? LiveRamp solves that by serving as a single, centralized command center for upstream audience planning. Discover how to seamlessly integrate first-party CRM records, second-party partner assets, and curated third-party datasets to build high-precision segments before distribution.</p></div></div>",
+    "start": "2027-02-24T22:00:00.000Z",
+    "end": "2027-02-24T22:30:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-10T20:49:11.397Z",
+    "createdBy": "Import",
+    "lastModified": "2026-09-18T16:38:49.200Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "3706f565-c2e2-4409-8984-89847cc9ddae",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "Small Team, Big Signal: How Lean Teams Can Propel Reach and ROAS in a Single Quarter",
+    "code": "CREATE1005",
+    "category": {
+      "id": "72f6cede-46f0-452a-87d0-99e489b06cd8",
+      "name": "Create"
+    },
+    "type": {
+      "id": "3706f565-c2e2-4409-8984-89847cc9ddae",
+      "code": "CREATE1005",
+      "name": "Session"
+    },
+    "start": "2027-02-24T23:00:00.000Z",
+    "end": "2027-02-24T23:30:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-10T20:49:11.397Z",
+    "createdBy": "Import",
+    "lastModified": "2026-09-18T16:43:10.883Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "b62f40e1-786d-48ca-8e1e-eebab8e8fdaa",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "Privacy, Policy, and AI: What Marketers Need to Get Right in 2027",
+    "code": "IMAG1005",
+    "category": {
+      "id": "b2297616-c9ec-4e7e-a6b1-ef1cdce47863",
+      "name": "Imagine"
+    },
+    "type": {
+      "id": "b62f40e1-786d-48ca-8e1e-eebab8e8fdaa",
+      "code": "IMAG1005",
+      "name": "Session"
+    },
+    "start": "2027-02-24T23:00:00.000Z",
+    "end": "2027-02-24T23:30:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-10T20:49:11.397Z",
+    "createdBy": "Import",
+    "lastModified": "2026-11-05T17:47:10.180Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "eae39e09-1651-4571-a862-0892a55e8e6b",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "Measurement, Mastered: Deliver Unified, Deduplicated Measurement at Scale with Cross-Media Intelligence",
+    "code": "BUILD1005",
+    "category": {
+      "id": "c86a2d6a-4b46-4a64-9cc4-433ebe3b4a62",
+      "name": "Build"
+    },
+    "type": {
+      "id": "eae39e09-1651-4571-a862-0892a55e8e6b",
+      "code": "BUILD1005",
+      "name": "Session"
+    },
+    "description": "<div class=\"ag87-crtemvc-hsbk\"><div class=\"css-vsf5of\"><p class=\"carina-rte-public-DraftStyleDefault-block\">Do you actually know your cross-channel reach and frequency or are you just reconciling reports? Discover how LiveRamp's Cross-Media Intelligence breaks down boundaries across walled gardens and open web channels to provide a single, deduplicated view of media performance across CTV, programmatic, audio, and social – built on a foundation of secure identity resolution and powered by the LiveRamp Clean Room.</p></div></div>",
+    "start": "2027-02-24T23:00:00.000Z",
+    "end": "2027-02-24T23:30:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-15T19:29:21.010Z",
+    "createdBy": "megan.murray@liveramp.com",
+    "lastModified": "2026-09-15T19:30:25.260Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "03b8bf13-68d5-4c1c-8919-033da40dd437",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "Keynote",
+    "code": "KEY1002",
+    "category": {
+      "id": "2130c9b6-8dd6-4335-b04b-7947442ecfe1",
+      "name": "Keynote"
+    },
+    "type": {
+      "id": "03b8bf13-68d5-4c1c-8919-033da40dd437",
+      "code": "KEY1002",
+      "name": "Session"
+    },
+    "start": "2027-02-25T00:00:00.000Z",
+    "end": "2027-02-25T01:00:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-10T20:49:11.397Z",
+    "createdBy": "Import",
+    "lastModified": "2026-09-10T20:49:11.397Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "dba91759-6f4d-4ed9-8035-40c176aee6b1",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "Networking Reception",
+    "code": "NET1008",
+    "category": {
+      "id": "012d1d1a-8b2d-4b68-9f72-dd5efafd1a22",
+      "name": "Networking"
+    },
+    "type": {
+      "id": "dba91759-6f4d-4ed9-8035-40c176aee6b1",
+      "code": "NET1008",
+      "name": "Session"
+    },
+    "start": "2027-02-25T01:00:00.000Z",
+    "end": "2027-02-25T02:00:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-10T20:49:11.397Z",
+    "createdBy": "Import",
+    "lastModified": "2026-09-10T20:49:11.397Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "1694a26c-a42b-4c95-88f3-cd0dd4a5ccac",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "Registration",
+    "code": "NET1009",
+    "category": {
+      "id": "012d1d1a-8b2d-4b68-9f72-dd5efafd1a22",
+      "name": "Networking"
+    },
+    "type": {
+      "id": "1694a26c-a42b-4c95-88f3-cd0dd4a5ccac",
+      "code": "NET1009",
+      "name": "Session"
+    },
+    "start": "2027-02-25T15:00:00.000Z",
+    "end": "2027-02-25T23:00:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-15T19:36:35.693Z",
+    "createdBy": "megan.murray@liveramp.com",
+    "lastModified": "2026-09-15T19:36:36.493Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "a12c2163-a0fc-4402-b11f-743f09ada7a3",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "Grab and Go Breakfast",
+    "code": "NET1015",
+    "category": {
+      "id": "06a72d78-a632-4a4e-89bc-4efa0ca39c64",
+      "name": "Meal"
+    },
+    "type": {
+      "id": "a12c2163-a0fc-4402-b11f-743f09ada7a3",
+      "code": "NET1015",
+      "name": "Session"
+    },
+    "start": "2027-02-25T15:30:00.000Z",
+    "end": "2027-02-25T17:00:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-15T19:31:07.797Z",
+    "createdBy": "megan.murray@liveramp.com",
+    "lastModified": "2026-09-15T19:31:08.633Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "29dea490-ed0b-4c70-a9b4-a263f14a8127",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "Keynote",
+    "code": "KEY1003",
+    "category": {
+      "id": "2130c9b6-8dd6-4335-b04b-7947442ecfe1",
+      "name": "Keynote"
+    },
+    "type": {
+      "id": "29dea490-ed0b-4c70-a9b4-a263f14a8127",
+      "code": "KEY1003",
+      "name": "Session"
+    },
+    "start": "2027-02-25T16:30:00.000Z",
+    "end": "2027-02-25T18:00:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-10T20:49:11.397Z",
+    "createdBy": "Import",
+    "lastModified": "2026-09-10T20:49:11.397Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "75866b84-9ed5-4381-be86-8277b7717b35",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "Break",
+    "code": "NET1011",
+    "category": {
+      "id": "012d1d1a-8b2d-4b68-9f72-dd5efafd1a22",
+      "name": "Networking"
+    },
+    "type": {
+      "id": "75866b84-9ed5-4381-be86-8277b7717b35",
+      "code": "NET1011",
+      "name": "Session"
+    },
+    "start": "2027-02-25T18:00:00.000Z",
+    "end": "2027-02-25T18:30:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-10T20:49:11.397Z",
+    "createdBy": "Import",
+    "lastModified": "2026-09-18T16:39:14.960Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "088c6aa2-2f2a-4d73-81ea-cb47b256c892",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "All Lift, No Leak: How to Make Every Media Dollar Earn Its Keep",
+    "code": "CREATE1006",
+    "category": {
+      "id": "72f6cede-46f0-452a-87d0-99e489b06cd8",
+      "name": "Create"
+    },
+    "type": {
+      "id": "088c6aa2-2f2a-4d73-81ea-cb47b256c892",
+      "code": "CREATE1006",
+      "name": "Session"
+    },
+    "start": "2027-02-25T18:30:00.000Z",
+    "end": "2027-02-25T19:00:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-10T20:49:11.397Z",
+    "createdBy": "Import",
+    "lastModified": "2026-11-05T17:47:41.167Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "90ec07a2-a7a2-4c60-9db8-d0657dc2372d",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "The Agentic Media Network: Unlock Enterprise Growth with AI-Powered Advertiser Collaboration",
+    "code": "BUILD1006",
+    "category": {
+      "id": "c86a2d6a-4b46-4a64-9cc4-433ebe3b4a62",
+      "name": "Build"
+    },
+    "type": {
+      "id": "90ec07a2-a7a2-4c60-9db8-d0657dc2372d",
+      "code": "BUILD1006",
+      "name": "Session"
+    },
+    "description": "<div class=\"ag87-crtemvc-hsbk\"><div class=\"css-vsf5of\"><p class=\"carina-rte-public-DraftStyleDefault-block\">Competitive retail and commerce media networks know that managing complex data clean room partnerships, custom audience modeling, and closed-loop measurement across hundreds of advertisers creates massive operational overhead. Learn how forward-thinking media networks are partnering with LiveRamp to build an agentic infrastructure rooted in an interoperable identity foundation that automates end-to-end advertiser collaboration, streamlining technical operations and unlocking scalable growth.&nbsp;</p></div></div>",
+    "start": "2027-02-25T18:30:00.000Z",
+    "end": "2027-02-25T19:00:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-10T20:49:11.397Z",
+    "createdBy": "Import",
+    "lastModified": "2026-09-18T16:43:35.883Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "e37de133-ccc5-47cd-a39d-8e6d39192c92",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "Agents, Take the Wheel: How to Scale Autonomous Operational Setup, from Configuration to Optimization",
+    "code": "IMAG1006",
+    "category": {
+      "id": "b2297616-c9ec-4e7e-a6b1-ef1cdce47863",
+      "name": "Imagine"
+    },
+    "type": {
+      "id": "e37de133-ccc5-47cd-a39d-8e6d39192c92",
+      "code": "IMAG1006",
+      "name": "Session"
+    },
+    "start": "2027-02-25T18:30:00.000Z",
+    "end": "2027-02-25T19:00:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-10T20:49:11.397Z",
+    "createdBy": "Import",
+    "lastModified": "2026-09-18T16:35:22.710Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "4083f34c-f96a-43a5-b753-4f5b19fd600d",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "Agents, Enriched: Power Your AI with Real-World, Permissioned Data from the LiveRamp Marketplace",
+    "code": "BUILD1007",
+    "category": {
+      "id": "c86a2d6a-4b46-4a64-9cc4-433ebe3b4a62",
+      "name": "Build"
+    },
+    "type": {
+      "id": "4083f34c-f96a-43a5-b753-4f5b19fd600d",
+      "code": "BUILD1007",
+      "name": "Session"
+    },
+    "start": "2027-02-25T19:30:00.000Z",
+    "end": "2027-02-25T20:00:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-10T20:49:11.397Z",
+    "createdBy": "Import",
+    "lastModified": "2026-09-18T16:39:49.833Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "6e9913f4-fff6-44ee-b8ae-68ae49125ef6",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "Not All Identity is Created Equal: Unlock Signal-Driven Customer Experiences with Identity that Holds",
+    "code": "CREATE1007",
+    "category": {
+      "id": "72f6cede-46f0-452a-87d0-99e489b06cd8",
+      "name": "Create"
+    },
+    "type": {
+      "id": "6e9913f4-fff6-44ee-b8ae-68ae49125ef6",
+      "code": "CREATE1007",
+      "name": "Session"
+    },
+    "start": "2027-02-25T19:30:00.000Z",
+    "end": "2027-02-25T20:00:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-10T20:49:11.397Z",
+    "createdBy": "Import",
+    "lastModified": "2026-09-18T16:44:04.777Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "998909e3-c8ca-473a-bf9b-725523642d4f",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "Always Be Optimizing: The Agent-Powered Path from Cross-Channel Measurement to Continuous Performance Gains",
+    "code": "IMAG1007",
+    "category": {
+      "id": "b2297616-c9ec-4e7e-a6b1-ef1cdce47863",
+      "name": "Imagine"
+    },
+    "type": {
+      "id": "998909e3-c8ca-473a-bf9b-725523642d4f",
+      "code": "IMAG1007",
+      "name": "Session"
+    },
+    "start": "2027-02-25T19:30:00.000Z",
+    "end": "2027-02-25T20:00:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-10T20:49:11.397Z",
+    "createdBy": "Import",
+    "lastModified": "2026-09-10T20:49:11.397Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "940f1ff7-61ce-4b61-b545-6e47e49bc620",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "Lunch",
+    "code": "NET1012",
+    "category": {
+      "id": "06a72d78-a632-4a4e-89bc-4efa0ca39c64",
+      "name": "Meal"
+    },
+    "type": {
+      "id": "940f1ff7-61ce-4b61-b545-6e47e49bc620",
+      "code": "NET1012",
+      "name": "Session"
+    },
+    "start": "2027-02-25T20:00:00.000Z",
+    "end": "2027-02-25T21:00:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-10T20:49:11.397Z",
+    "createdBy": "Import",
+    "lastModified": "2026-09-18T16:35:53.520Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "22d58632-dc19-4a95-b3e2-6596ba5c65c2",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "The Identity Imperative: Match More, Waste Less, and Build AI that Actually Performs with Durable Identity",
+    "code": "BUILD1008",
+    "category": {
+      "id": "c86a2d6a-4b46-4a64-9cc4-433ebe3b4a62",
+      "name": "Build"
+    },
+    "type": {
+      "id": "22d58632-dc19-4a95-b3e2-6596ba5c65c2",
+      "code": "BUILD1008",
+      "name": "Session"
+    },
+    "start": "2027-02-25T21:00:00.000Z",
+    "end": "2027-02-25T21:30:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-10T20:49:11.397Z",
+    "createdBy": "Import",
+    "lastModified": "2026-09-18T16:40:22.243Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "7f3331d2-c18c-4932-85b1-c9e3ef3f5181",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "From Scattered to Starting-Line Ready: How Agents Clear the Setup Blockers Holding Back Your Best Use Cases",
+    "code": "CREATE1008",
+    "category": {
+      "id": "72f6cede-46f0-452a-87d0-99e489b06cd8",
+      "name": "Create"
+    },
+    "type": {
+      "id": "7f3331d2-c18c-4932-85b1-c9e3ef3f5181",
+      "code": "CREATE1008",
+      "name": "Session"
+    },
+    "start": "2027-02-25T21:00:00.000Z",
+    "end": "2027-02-25T21:30:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-10T20:49:11.397Z",
+    "createdBy": "Import",
+    "lastModified": "2026-09-18T16:44:40.703Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "e07ae0f1-a273-4a52-a0c8-3ddd1a29b602",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "Too Smart to Act: Turn Reporting Overload into Digestible, Decision-Ready Insights with Agents",
+    "code": "IMAG1008",
+    "category": {
+      "id": "b2297616-c9ec-4e7e-a6b1-ef1cdce47863",
+      "name": "Imagine"
+    },
+    "type": {
+      "id": "e07ae0f1-a273-4a52-a0c8-3ddd1a29b602",
+      "code": "IMAG1008",
+      "name": "Session"
+    },
+    "start": "2027-02-25T21:00:00.000Z",
+    "end": "2027-02-25T21:30:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-10T20:49:11.397Z",
+    "createdBy": "Import",
+    "lastModified": "2026-09-10T20:49:11.397Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "8bb8aac2-ce33-4dcb-bcc5-03cd8027aa13",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "Break",
+    "code": "NET1013",
+    "category": {
+      "id": "012d1d1a-8b2d-4b68-9f72-dd5efafd1a22",
+      "name": "Networking"
+    },
+    "type": {
+      "id": "8bb8aac2-ce33-4dcb-bcc5-03cd8027aa13",
+      "code": "NET1013",
+      "name": "Session"
+    },
+    "start": "2027-02-25T21:30:00.000Z",
+    "end": "2027-02-25T22:00:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-10T20:49:11.397Z",
+    "createdBy": "Import",
+    "lastModified": "2026-09-18T16:40:55.793Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "217945d6-11bf-43d0-a9a7-fcffae0e07a0",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "Wired for Outcomes: How Technology Platforms Turn Fragmented Data into Measurable Results and Defensible ROI",
+    "code": "CREATE1009",
+    "category": {
+      "id": "72f6cede-46f0-452a-87d0-99e489b06cd8",
+      "name": "Create"
+    },
+    "type": {
+      "id": "217945d6-11bf-43d0-a9a7-fcffae0e07a0",
+      "code": "CREATE1009",
+      "name": "Session"
+    },
+    "start": "2027-02-25T22:00:00.000Z",
+    "end": "2027-02-25T22:30:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-10T20:49:11.397Z",
+    "createdBy": "Import",
+    "lastModified": "2026-09-18T16:36:22.383Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "27fe8fd6-f108-488f-b699-18f3b143c9e4",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "Identity as Infrastructure: Engineer a Scalable, Interoperable AI Stack with LiveRamp",
+    "code": "BUILD1009",
+    "category": {
+      "id": "c86a2d6a-4b46-4a64-9cc4-433ebe3b4a62",
+      "name": "Build"
+    },
+    "type": {
+      "id": "27fe8fd6-f108-488f-b699-18f3b143c9e4",
+      "code": "BUILD1009",
+      "name": "Session"
+    },
+    "start": "2027-02-25T22:00:00.000Z",
+    "end": "2027-02-25T22:30:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  },
+  {
+    "includedSession": false,
+    "created": "2026-09-10T20:49:11.397Z",
+    "createdBy": "Import",
+    "lastModified": "2026-09-18T16:45:12.777Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
+    "id": "2d06993e-082e-4dd9-ba85-a7ca723cab2c",
+    "virtual": false,
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "title": "Commerce Media’s New Playbook: From Audience Sales to Measurable Business Outcomes",
+    "code": "IMAG1009",
+    "category": {
+      "id": "b2297616-c9ec-4e7e-a6b1-ef1cdce47863",
+      "name": "Imagine"
+    },
+    "type": {
+      "id": "2d06993e-082e-4dd9-ba85-a7ca723cab2c",
+      "code": "IMAG1009",
+      "name": "Session"
+    },
+    "start": "2027-02-25T22:00:00.000Z",
+    "end": "2027-02-25T22:30:00.000Z",
+    "status": "Active",
+    "enableWaitlist": false,
+    "capacityUnlimited": true,
+    "virtualCapacityUnlimited": true,
+    "timezone": "America/Los_Angeles",
+    "displayOnAgenda": true,
+    "featured": false,
+    "openForRegistration": true,
+    "openForAttendeeHub": true,
+    "order": 99999,
+    "speakers": []
+  }
+]

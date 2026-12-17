@@ -1,0 +1,214 @@
+[
+  {
+    "id": "b8ab3d53-aa19-4313-9ef8-2f632bc0b4ec",
+    "order": 86,
+    "contact": {
+      "id": "6429881c-834c-4d6e-afe3-428656c11432"
+    },
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "firstName": "Alan",
+    "lastName": "Chapell",
+    "code": "AlanChapell;ns",
+    "company": "Chapell & Associates",
+    "title": "President",
+    "category": {
+      "id": "359373f4-1027-489e-88e3-029990d7e1f0",
+      "name": "Speakers"
+    },
+    "links": {
+      "profilePicture": {
+        "href": "https://custom.cvent.com/950501273C0449BD95230EDB412910F7/files/event/72b3e7b37fdb41b184cc3a2af7d892ba/e39703cc87994d44a19758f03a09f66a.png"
+      }
+    },
+    "visibility": true,
+    "biography": "Alan Chapell is a privacy attorney and digital media policy consultant who advises companies, trade groups, and policymakers on how law shapes advertising technology. He is president of Chapell & Associates and chairs the board of the Network Advertising Initiative (NAI), a self-regulatory association for digital advertising.\r\n\r\nAlan also serves on multiple advisory boards across the adtech ecosystem. There he counsels founders and executives on data governance, consumer privacy, and competition issues as their products and business models scale. His board work shows him how regulatory pressure reaches platforms, publishers, measurement providers, and ad networks, and how each responds.\r\n\r\nThe U.S. Trustee's Office has appointed Alan to evaluate privacy issues in more than 30 major bankruptcies. In those cases, he examines whether a company's privacy promises hold up when its customer data becomes an asset of the estate. Policymakers around the world consult him as an expert resource on privacy, antitrust, and digital media.\r\n\r\nAlan hosts The Monopoly Report, a podcast on antitrust and competition in digital markets. He writes regularly and speaks at industry and policy events, where he turns legal and regulatory developments into practical guidance for business audiences.\r\n\r\nOutside the law, Alan is former touring  musician with eight studio albums and international tours to his credit. He currently lives in New York with his wife and two young children.",
+    "featured": false
+  },
+  {
+    "id": "83860f93-c65d-4684-8bce-d4ef479bd301",
+    "order": 113,
+    "contact": {
+      "id": "8bac0447-8c87-4385-942b-1119938833f0"
+    },
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "firstName": "Tara",
+    "lastName": "Cleary-Gaillard",
+    "code": "TaraCleary-Gaillard;lr",
+    "company": "LiveRamp",
+    "title": "Lead Product Marketing Manager",
+    "category": {
+      "id": "359373f4-1027-489e-88e3-029990d7e1f0",
+      "name": "Speakers"
+    },
+    "links": {
+      "profilePicture": {
+        "href": "https://custom.cvent.com/950501273C0449BD95230EDB412910F7/files/event/72b3e7b37fdb41b184cc3a2af7d892ba/c3a5c90937ea4e83bcf1e1b440d47ab7.jpeg"
+      }
+    },
+    "visibility": true,
+    "biography": "Tara Cleary-Gaillard is the lead product marketing manager for LiveRamp’s Measurement and Optimization suite, including Signal Hub and Cross-Media Intelligence. She specializes in first-party data strategy, advertising measurement, and personalization. Her strength is making complex technology easy to understand and showing customers why it’s worth adopting.\r\n\r\nPreviously, at Epsilon and a CDP startup, Tara partnered with marketing teams at Fortune 500 brands across healthcare, finance, travel, and e-commerce to sharpen positioning, design and execute go-to-market strategies, and use data and AI to personalize customer experiences across channels. Before moving into tech, she spent more than 15 years in go-to-market roles as a marketing director, consultant, and sales director.\r\n\r\nTara holds an MBA and an MA in International Business and Affairs from the George Washington University and a BA in Psychology from Ithaca College. She speaks English and French. Outside of work, she loves visiting family in Canada, Scotland, and France or spending time with her pups, Bailey and Freckles.",
+    "featured": false
+  },
+  {
+    "id": "38040d03-9751-4e89-9d85-5d0e5a0c5818",
+    "order": 111,
+    "contact": {
+      "id": "d0a25ca9-c0c2-4bfd-b184-9fc8c9cf86bd"
+    },
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "firstName": "Connor",
+    "lastName": "Green",
+    "code": "ConorGreen;ns",
+    "company": "Google",
+    "title": "Business Development Manager, Commerce Media",
+    "category": {
+      "id": "359373f4-1027-489e-88e3-029990d7e1f0",
+      "name": "Speakers"
+    },
+    "links": {
+      "profilePicture": {
+        "href": "https://custom.cvent.com/950501273C0449BD95230EDB412910F7/files/event/72b3e7b37fdb41b184cc3a2af7d892ba/0fc8bfe8c99747349a642610da7ccc99.jpg"
+      }
+    },
+    "visibility": true,
+    "biography": "Throughout his 15-year tenure at Google, Connor has helped organizations of all sizes grow by using Google’s advertising solutions, spanning Search, Shopping, and YouTube. In his capacity as Commerce Business Development Manager, he specializes in facilitating connections between retailers and brands across Google Marketing Platforms, with a focus on Google’s DSP, Display & Video 360. Connor holds an economics degree from Middlebury College and is based in Google’s Cambridge, Massachusetts office.",
+    "featured": false
+  },
+  {
+    "id": "ed2ecf1e-3cae-4020-8d99-6fda7629dbb4",
+    "order": 116,
+    "contact": {
+      "id": "2bc40ec4-b148-49ac-9e25-6fd839e99404"
+    },
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "firstName": "Zack",
+    "lastName": "Kass",
+    "code": "ZackKass;ns",
+    "company": "Global AI Advisor",
+    "title": "Founder and Keynote Speaker",
+    "category": {
+      "id": "359373f4-1027-489e-88e3-029990d7e1f0",
+      "name": "Speakers"
+    },
+    "links": {},
+    "visibility": true,
+    "biography": "Enter your speaker biography below. Maximum 2500 characters.:\r\nZack has worked at the frontier of AI and now helps organizations put it to work every day. A philosopher and builder, he brings an independent perspective grounded in real-world experience and a personal conviction that the future we’re building matters. His keynotes help audiences understand the opportunities, confront the risks, and find their own agency in shaping what comes next.",
+    "featured": false
+  },
+  {
+    "id": "90fbc25f-e075-4494-b32c-419ac6e85f97",
+    "order": 114,
+    "contact": {
+      "id": "fe0c5ddf-896b-4585-b403-5ce6876db387"
+    },
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "firstName": "John",
+    "lastName": "Lanigan",
+    "code": "JohnLanigan;lr",
+    "company": "LiveRamp",
+    "title": "Principal Product Marketing Manager",
+    "category": {
+      "id": "359373f4-1027-489e-88e3-029990d7e1f0",
+      "name": "Speakers"
+    },
+    "links": {
+      "profilePicture": {
+        "href": "https://custom.cvent.com/950501273C0449BD95230EDB412910F7/files/event/72b3e7b37fdb41b184cc3a2af7d892ba/2c4b3bb04f25494c8338d348e7147f49.jpeg"
+      }
+    },
+    "visibility": true,
+    "biography": "John leads go-to-market strategy for LiveRamp's identity products, helping enterprises turn consumer data into measurable results across marketing and advertising. With nearly two decades of experience in the space, he works with brands to connect customer data across channels while keeping privacy at the center. Today, he focuses on helping clients build cloud-based data strategies that enable more relevant consumer engagement without compromising trust.",
+    "featured": false
+  },
+  {
+    "id": "89b59bc6-395d-4ff7-ad03-e52dcd2f215c",
+    "order": 115,
+    "contact": {
+      "id": "c1bf511f-f76d-4e95-9af7-a4df6cacead4"
+    },
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "firstName": "Sam",
+    "lastName": "White",
+    "code": "SamWhite;lr",
+    "company": "LiveRamp",
+    "title": "Head of Product, Signals",
+    "category": {
+      "id": "359373f4-1027-489e-88e3-029990d7e1f0",
+      "name": "Speakers"
+    },
+    "links": {
+      "profilePicture": {
+        "href": "https://custom.cvent.com/950501273C0449BD95230EDB412910F7/files/event/72b3e7b37fdb41b184cc3a2af7d892ba/0b0352236ae240d69b61da3cd5b61db0.png"
+      }
+    },
+    "visibility": true,
+    "biography": "Sam leads product management for signals, addressability, and optimization at LiveRamp. Previously, he managed business development and partnerships for LiveRamp's addressability network and ATS, building integrations with the supply side of LiveRamp across publishers, programmatic platforms, header bidders, and adservers.",
+    "featured": false
+  },
+  {
+    "id": "f6a3b89f-b0e0-48be-8faa-574392e0b388",
+    "order": 112,
+    "contact": {
+      "id": "2169f4ca-dd22-49d9-9325-76fed3f842df"
+    },
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "firstName": "Matthew",
+    "lastName": "Whitehead",
+    "code": "MatthewWhitehead;ns",
+    "company": "ALSAC/St. Jude",
+    "title": "Manager - Segmentation and Activation",
+    "category": {
+      "id": "359373f4-1027-489e-88e3-029990d7e1f0",
+      "name": "Speakers"
+    },
+    "links": {
+      "profilePicture": {
+        "href": "https://custom.cvent.com/950501273C0449BD95230EDB412910F7/files/event/72b3e7b37fdb41b184cc3a2af7d892ba/14e69b128d9a4f59914e49c57ff09a0d.png"
+      }
+    },
+    "visibility": true,
+    "biography": "Matthew Whitehead\r\nManager, Segmentation & Channel Activation | ALSAC/St. Jude Children's Research Hospital\r\n\r\nMatthew Whitehead is a digital marketing and audience strategy leader with more than a decade of experience connecting data, technology, and marketing to create meaningful customer experiences. As Manager of Segmentation & Channel Activation at ALSAC, the fundraising and awareness organization for St. Jude Children's Research Hospital, Matthew helps lead the organization's audience segmentation and activation strategy, focusing on unlocking the potential of first-party data, customer data platforms (CDPs), and integrated marketing technologies.\r\n\r\nThroughout his career, Matthew has specialized in bridging the gap between technical capabilities and business strategy. At ALSAC, he has helped expand the organization's use of first-party data from 25 million to 45 million profiles while streamlining audience operations and improving cross-channel activation capabilities.\r\n\r\nPreviously, Matthew held digital marketing and technology leadership roles at Vail Resorts, where he managed enterprise marketing technology platforms, developed audience strategies, and drove operational improvements across multiple brands.\r\n\r\nMatthew holds an MBA from the University of Colorado Denver and a bachelor's degree in Marketing from the University of Colorado Boulder. He is known for his collaborative leadership style and passion for problem-solving, he brings a practical perspective on leveraging data, technology, and teamwork to drive marketing innovation.",
+    "featured": false
+  },
+  {
+    "id": "572c776f-e7a4-4dc8-822e-5c9df23d4f65",
+    "order": 110,
+    "contact": {
+      "id": "e7ff1640-64d0-4fe8-b2f8-4eae88084b16"
+    },
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "firstName": "Mark",
+    "lastName": "Williamson",
+    "code": "MarkWilliamson;ns",
+    "company": "Costco Wholesale",
+    "title": "AVP Retail Media",
+    "category": {
+      "id": "359373f4-1027-489e-88e3-029990d7e1f0",
+      "name": "Speakers"
+    },
+    "links": {
+      "profilePicture": {
+        "href": "https://custom.cvent.com/950501273C0449BD95230EDB412910F7/files/event/72b3e7b37fdb41b184cc3a2af7d892ba/d9f4a1191b69441fa8cb5673ec9c1835.jpg"
+      }
+    },
+    "visibility": true,
+    "biography": "Mark Williamson is AVP of Retail Media at Costco Wholesale, where he leads the strategic expansion of the retailer’s advertising ecosystem. A veteran of the commerce media industry, Mark brings a wealth of experience, having successfully built and scaled retail media programs at Sam’s Club, Ahold Delhaize USA, and Epsilon/CitrusAd before joining Costco in 2023.\r\n\r\nAt Costco, Mark and team are architecting a retail media platform fundamentally designed \"the Costco way.\" Under his leadership, the network prioritizes member trust, merchant alignment, and long-term value over short-term ad monetization. Mark is highly focused on leveraging omnichannel data to bridge the gap between digital discovery and physical warehouse sales, delivering a transparent, closed-loop platform that drives provable outcomes for brand partners and optimizes experiences for members.",
+    "featured": false
+  }
+]
