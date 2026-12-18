@@ -368,7 +368,7 @@
     "includedSession": false,
     "created": "2026-09-10T20:49:11.397Z",
     "createdBy": "Import",
-    "lastModified": "2026-12-17T16:19:50.640Z",
+    "lastModified": "2026-12-18T20:14:42.763Z",
     "lastModifiedBy": "megan.murray@liveramp.com",
     "id": "397c181d-4fdd-4d04-9b86-1e46bd89e0e6",
     "virtual": false,
@@ -398,11 +398,7 @@
     "openForRegistration": true,
     "openForAttendeeHub": true,
     "order": 99999,
-    "speakers": [
-      {
-        "id": "f6a3b89f-b0e0-48be-8faa-574392e0b388"
-      }
-    ]
+    "speakers": []
   },
   {
     "includedSession": false,
@@ -746,7 +742,7 @@
     "includedSession": false,
     "created": "2026-09-10T20:49:11.397Z",
     "createdBy": "Import",
-    "lastModified": "2026-12-18T16:45:05.497Z",
+    "lastModified": "2026-12-18T20:15:10.157Z",
     "lastModifiedBy": "megan.murray@liveramp.com",
     "id": "3706f565-c2e2-4409-8984-89847cc9ddae",
     "virtual": false,
@@ -776,11 +772,7 @@
     "openForRegistration": true,
     "openForAttendeeHub": true,
     "order": 99999,
-    "speakers": [
-      {
-        "id": "b94055bf-f913-4c03-ad8d-bfdc9d71ac6e"
-      }
-    ]
+    "speakers": []
   },
   {
     "includedSession": false,
@@ -863,14 +855,14 @@
     "includedSession": false,
     "created": "2026-09-15T19:29:21.010Z",
     "createdBy": "megan.murray@liveramp.com",
-    "lastModified": "2026-12-17T19:18:50.987Z",
+    "lastModified": "2026-12-18T21:16:26.923Z",
     "lastModifiedBy": "megan.murray@liveramp.com",
     "id": "03b8bf13-68d5-4c1c-8919-033da40dd437",
     "virtual": false,
     "event": {
       "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
     },
-    "title": "The Next Renaissance: A forward-looking vision of how AI transforms work, industries, and human potential — reframing the narrative from dystopia to opportunity",
+    "title": "Keynote",
     "code": "KEY1002",
     "category": {
       "id": "2130c9b6-8dd6-4335-b04b-7947442ecfe1",
@@ -881,7 +873,6 @@
       "code": "KEY1002",
       "name": "Session"
     },
-    "description": "<div class=\"ag87-crtemvc-hsbk\"><div class=\"css-vsf5of\"><p class=\"carina-rte-public-DraftStyleDefault-block\">AI is the most powerful tool we’ve ever built for expanding human potential and human flourishing. But that outcome isn’t guaranteed. Rather than painting a utopian or dystopian future, Zack draws on 15+ years at the frontier of AI to demonstrate how technology expands what’s possible, but human choice determines where it leads.</p></div></div>",
     "start": "2027-02-25T00:00:00.000Z",
     "end": "2027-02-25T01:00:00.000Z",
     "status": "Active",
@@ -893,13 +884,9 @@
     "featured": false,
     "openForRegistration": true,
     "openForAttendeeHub": true,
-    "dataTagCode": "The Next Renaissance: A f",
+    "dataTagCode": "Keynote",
     "order": 99999,
-    "speakers": [
-      {
-        "id": "ed2ecf1e-3cae-4020-8d99-6fda7629dbb4"
-      }
-    ]
+    "speakers": []
   },
   {
     "includedSession": false,
@@ -1013,14 +1000,14 @@
     "includedSession": false,
     "created": "2026-09-15T19:31:07.797Z",
     "createdBy": "megan.murray@liveramp.com",
-    "lastModified": "2026-09-15T19:31:08.633Z",
+    "lastModified": "2026-12-18T21:17:32.663Z",
     "lastModifiedBy": "megan.murray@liveramp.com",
     "id": "29dea490-ed0b-4c70-a9b4-a263f14a8127",
     "virtual": false,
     "event": {
       "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
     },
-    "title": "Keynote",
+    "title": "The Next Renaissance: A forward-looking vision of how AI transforms work, industries, and human potential — reframing the narrative from dystopia to opportunity",
     "code": "KEY1003",
     "category": {
       "id": "2130c9b6-8dd6-4335-b04b-7947442ecfe1",
@@ -1031,6 +1018,7 @@
       "code": "KEY1003",
       "name": "Session"
     },
+    "description": "<div class=\"ag87-crtemvc-hsbk\"><div class=\"css-vsf5of\"><p class=\"carina-rte-public-DraftStyleDefault-block\">AI is the most powerful tool we’ve ever built for expanding human potential and human flourishing. But that outcome isn’t guaranteed. Rather than painting a utopian or dystopian future, Zack draws on 15+ years at the frontier of AI to demonstrate how technology expands what’s possible, but human choice determines where it leads.</p></div></div>",
     "start": "2027-02-25T16:30:00.000Z",
     "end": "2027-02-25T18:00:00.000Z",
     "status": "Active",
@@ -1042,8 +1030,13 @@
     "featured": false,
     "openForRegistration": true,
     "openForAttendeeHub": true,
+    "dataTagCode": "The Next Renaissance: A f",
     "order": 99999,
-    "speakers": []
+    "speakers": [
+      {
+        "id": "ed2ecf1e-3cae-4020-8d99-6fda7629dbb4"
+      }
+    ]
   },
   {
     "includedSession": false,

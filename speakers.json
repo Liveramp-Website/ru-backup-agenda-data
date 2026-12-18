@@ -1,5 +1,32 @@
 [
   {
+    "id": "724a62d9-6bd5-42ff-bd0c-b6ce8cf72b82",
+    "order": 121,
+    "contact": {
+      "id": "1b2304d0-b367-4043-b7d1-0fdcb272fe26"
+    },
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "firstName": "Anne",
+    "lastName": "Acker",
+    "code": "AnneAcker;ns",
+    "company": "LiveRamp",
+    "title": "SVP, US Field Sales",
+    "category": {
+      "id": "1bd6dc57-aad5-4525-b197-22b4fd4cc30b",
+      "name": "Moderators"
+    },
+    "links": {
+      "profilePicture": {
+        "href": "https://custom.cvent.com/950501273C0449BD95230EDB412910F7/files/event/72b3e7b37fdb41b184cc3a2af7d892ba/a71cb11e2614425ba79613023bd08a2e.jpg"
+      }
+    },
+    "visibility": true,
+    "internalNote": "https://custom.cvent.com/950501273C0449BD95230EDB412910F7/files/e1169b90a1034fc1832dafe82c3aa0ce.png",
+    "featured": false
+  },
+  {
     "id": "3f75ef36-513a-4c28-8c2d-1e1c8670465e",
     "order": 117,
     "contact": {
@@ -124,7 +151,7 @@
     "lastName": "Kass",
     "code": "ZackKass;ns",
     "company": "Global AI Advisor",
-    "title": "Founder and Keynote Speaker",
+    "title": "Global AI Advisor and Former Head of GTM",
     "category": {
       "id": "359373f4-1027-489e-88e3-029990d7e1f0",
       "name": "Speakers"
@@ -187,7 +214,7 @@
     },
     "links": {
       "profilePicture": {
-        "href": "https://custom.cvent.com/950501273C0449BD95230EDB412910F7/files/event/72b3e7b37fdb41b184cc3a2af7d892ba/b28c22cfc1224d0bbaf6a1326919df31.png"
+        "href": "https://custom.cvent.com/950501273C0449BD95230EDB412910F7/files/event/72b3e7b37fdb41b184cc3a2af7d892ba/55752b8b4d7e43dba256f599a899a493.png"
       }
     },
     "visibility": true,
