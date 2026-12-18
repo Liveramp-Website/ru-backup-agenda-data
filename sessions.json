@@ -255,8 +255,8 @@
     "includedSession": false,
     "created": "2026-09-10T20:49:11.397Z",
     "createdBy": "Import",
-    "lastModified": "2026-12-16T21:12:00.013Z",
-    "lastModifiedBy": "jason.chai@streamlinevents.com",
+    "lastModified": "2026-12-17T16:49:57.270Z",
+    "lastModifiedBy": "megan.murray@liveramp.com",
     "id": "28ed9e75-41fa-41eb-9528-186667e48d23",
     "virtual": false,
     "event": {
@@ -286,7 +286,11 @@
     "openForRegistration": true,
     "openForAttendeeHub": true,
     "order": 99999,
-    "speakers": []
+    "speakers": [
+      {
+        "id": "90fbc25f-e075-4494-b32c-419ac6e85f97"
+      }
+    ]
   },
   {
     "includedSession": false,
@@ -364,7 +368,7 @@
     "includedSession": false,
     "created": "2026-09-10T20:49:11.397Z",
     "createdBy": "Import",
-    "lastModified": "2026-09-18T16:37:13.840Z",
+    "lastModified": "2026-12-17T16:19:50.640Z",
     "lastModifiedBy": "megan.murray@liveramp.com",
     "id": "397c181d-4fdd-4d04-9b86-1e46bd89e0e6",
     "virtual": false,
@@ -394,13 +398,17 @@
     "openForRegistration": true,
     "openForAttendeeHub": true,
     "order": 99999,
-    "speakers": []
+    "speakers": [
+      {
+        "id": "f6a3b89f-b0e0-48be-8faa-574392e0b388"
+      }
+    ]
   },
   {
     "includedSession": false,
     "created": "2026-09-10T20:49:11.397Z",
     "createdBy": "Import",
-    "lastModified": "2026-11-05T17:45:15.880Z",
+    "lastModified": "2026-12-17T16:21:06.527Z",
     "lastModifiedBy": "megan.murray@liveramp.com",
     "id": "4b6255db-461f-4498-a182-7c2646e1d2f1",
     "virtual": false,
@@ -431,7 +439,11 @@
     "openForRegistration": true,
     "openForAttendeeHub": true,
     "order": 99999,
-    "speakers": []
+    "speakers": [
+      {
+        "id": "90fbc25f-e075-4494-b32c-419ac6e85f97"
+      }
+    ]
   },
   {
     "includedSession": false,
@@ -509,7 +521,7 @@
     "includedSession": false,
     "created": "2026-09-10T20:49:11.397Z",
     "createdBy": "Import",
-    "lastModified": "2026-11-05T17:45:54.637Z",
+    "lastModified": "2026-12-17T16:22:03.960Z",
     "lastModifiedBy": "megan.murray@liveramp.com",
     "id": "742f2b2a-ed7d-4716-bc04-39167e93b710",
     "virtual": false,
@@ -540,7 +552,14 @@
     "openForRegistration": true,
     "openForAttendeeHub": true,
     "order": 99999,
-    "speakers": []
+    "speakers": [
+      {
+        "id": "83860f93-c65d-4684-8bce-d4ef479bd301"
+      },
+      {
+        "id": "89b59bc6-395d-4ff7-ad03-e52dcd2f215c"
+      }
+    ]
   },
   {
     "includedSession": false,
@@ -727,7 +746,7 @@
     "includedSession": false,
     "created": "2026-09-10T20:49:11.397Z",
     "createdBy": "Import",
-    "lastModified": "2026-09-18T16:38:49.200Z",
+    "lastModified": "2026-12-18T16:45:05.497Z",
     "lastModifiedBy": "megan.murray@liveramp.com",
     "id": "3706f565-c2e2-4409-8984-89847cc9ddae",
     "virtual": false,
@@ -757,7 +776,11 @@
     "openForRegistration": true,
     "openForAttendeeHub": true,
     "order": 99999,
-    "speakers": []
+    "speakers": [
+      {
+        "id": "b94055bf-f913-4c03-ad8d-bfdc9d71ac6e"
+      }
+    ]
   },
   {
     "includedSession": false,
@@ -799,7 +822,7 @@
     "includedSession": false,
     "created": "2026-09-10T20:49:11.397Z",
     "createdBy": "Import",
-    "lastModified": "2026-11-05T17:47:10.180Z",
+    "lastModified": "2026-12-17T16:51:26.173Z",
     "lastModifiedBy": "megan.murray@liveramp.com",
     "id": "eae39e09-1651-4571-a862-0892a55e8e6b",
     "virtual": false,
@@ -830,20 +853,24 @@
     "openForRegistration": true,
     "openForAttendeeHub": true,
     "order": 99999,
-    "speakers": []
+    "speakers": [
+      {
+        "id": "07f18ee4-546f-488c-8b1d-b762cd4a738f"
+      }
+    ]
   },
   {
     "includedSession": false,
     "created": "2026-09-15T19:29:21.010Z",
     "createdBy": "megan.murray@liveramp.com",
-    "lastModified": "2026-09-15T19:30:25.260Z",
+    "lastModified": "2026-12-17T19:18:50.987Z",
     "lastModifiedBy": "megan.murray@liveramp.com",
     "id": "03b8bf13-68d5-4c1c-8919-033da40dd437",
     "virtual": false,
     "event": {
       "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
     },
-    "title": "Keynote",
+    "title": "The Next Renaissance: A forward-looking vision of how AI transforms work, industries, and human potential — reframing the narrative from dystopia to opportunity",
     "code": "KEY1002",
     "category": {
       "id": "2130c9b6-8dd6-4335-b04b-7947442ecfe1",
@@ -854,6 +881,7 @@
       "code": "KEY1002",
       "name": "Session"
     },
+    "description": "<div class=\"ag87-crtemvc-hsbk\"><div class=\"css-vsf5of\"><p class=\"carina-rte-public-DraftStyleDefault-block\">AI is the most powerful tool we’ve ever built for expanding human potential and human flourishing. But that outcome isn’t guaranteed. Rather than painting a utopian or dystopian future, Zack draws on 15+ years at the frontier of AI to demonstrate how technology expands what’s possible, but human choice determines where it leads.</p></div></div>",
     "start": "2027-02-25T00:00:00.000Z",
     "end": "2027-02-25T01:00:00.000Z",
     "status": "Active",
@@ -865,8 +893,13 @@
     "featured": false,
     "openForRegistration": true,
     "openForAttendeeHub": true,
+    "dataTagCode": "The Next Renaissance: A f",
     "order": 99999,
-    "speakers": []
+    "speakers": [
+      {
+        "id": "ed2ecf1e-3cae-4020-8d99-6fda7629dbb4"
+      }
+    ]
   },
   {
     "includedSession": false,
@@ -1088,14 +1121,14 @@
     "includedSession": false,
     "created": "2026-09-10T20:49:11.397Z",
     "createdBy": "Import",
-    "lastModified": "2026-11-05T17:47:41.167Z",
+    "lastModified": "2026-12-18T16:19:20.117Z",
     "lastModifiedBy": "megan.murray@liveramp.com",
     "id": "90ec07a2-a7a2-4c60-9db8-d0657dc2372d",
     "virtual": false,
     "event": {
       "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
     },
-    "title": "The Agentic Media Network: Unlock Enterprise Growth with AI-Powered Advertiser Collaboration",
+    "title": "Outcome-Based Intelligence: Scaling Media Networks with Goal-Driven AI Agents",
     "code": "BUILD1006",
     "category": {
       "id": "c86a2d6a-4b46-4a64-9cc4-433ebe3b4a62",
@@ -1118,8 +1151,13 @@
     "featured": false,
     "openForRegistration": true,
     "openForAttendeeHub": true,
+    "dataTagCode": "Outcome-Based Intelligenc",
     "order": 99999,
-    "speakers": []
+    "speakers": [
+      {
+        "id": "3f75ef36-513a-4c28-8c2d-1e1c8670465e"
+      }
+    ]
   },
   {
     "includedSession": false,

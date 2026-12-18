@@ -1,5 +1,33 @@
 [
   {
+    "id": "3f75ef36-513a-4c28-8c2d-1e1c8670465e",
+    "order": 117,
+    "contact": {
+      "id": "5a768f90-6f49-47d4-ad3c-287afb7796ff"
+    },
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "firstName": "Tom",
+    "lastName": "Affinito",
+    "code": "TomAffinito;lr",
+    "company": "LiveRamp",
+    "title": "Senior Industry GTM",
+    "category": {
+      "id": "359373f4-1027-489e-88e3-029990d7e1f0",
+      "name": "Speakers"
+    },
+    "links": {
+      "profilePicture": {
+        "href": "https://custom.cvent.com/950501273C0449BD95230EDB412910F7/files/event/72b3e7b37fdb41b184cc3a2af7d892ba/d0c691f811424e679f1c3e7528842c56.png"
+      }
+    },
+    "visibility": true,
+    "biography": "Tom Affinito is a Senior Industry Solution Marketer at LiveRamp, where he specializes in the convergence of collaboration, identity, AI, and cloud services for the Retail, CPG, QSR and Financial Service sectors. With a career spanning Silicon Valley’s most influential eras — including roles at NeXT, Netscape, Oracle and Apple — Tom brings a deep engineering perspective to modern data challenges. A Princeton-trained Electrical Engineer and Machine Learning specialist, Tom joined LiveRamp in 2014 and resides in San Jose with his family.",
+    "internalNote": "https://custom.cvent.com/950501273C0449BD95230EDB412910F7/files/e1169b90a1034fc1832dafe82c3aa0ce.png",
+    "featured": false
+  },
+  {
     "id": "b8ab3d53-aa19-4313-9ef8-2f632bc0b4ec",
     "order": 86,
     "contact": {
@@ -24,6 +52,7 @@
     },
     "visibility": true,
     "biography": "Alan Chapell is a privacy attorney and digital media policy consultant who advises companies, trade groups, and policymakers on how law shapes advertising technology. He is president of Chapell & Associates and chairs the board of the Network Advertising Initiative (NAI), a self-regulatory association for digital advertising.\r\n\r\nAlan also serves on multiple advisory boards across the adtech ecosystem. There he counsels founders and executives on data governance, consumer privacy, and competition issues as their products and business models scale. His board work shows him how regulatory pressure reaches platforms, publishers, measurement providers, and ad networks, and how each responds.\r\n\r\nThe U.S. Trustee's Office has appointed Alan to evaluate privacy issues in more than 30 major bankruptcies. In those cases, he examines whether a company's privacy promises hold up when its customer data becomes an asset of the estate. Policymakers around the world consult him as an expert resource on privacy, antitrust, and digital media.\r\n\r\nAlan hosts The Monopoly Report, a podcast on antitrust and competition in digital markets. He writes regularly and speaks at industry and policy events, where he turns legal and regulatory developments into practical guidance for business audiences.\r\n\r\nOutside the law, Alan is former touring  musician with eight studio albums and international tours to his credit. He currently lives in New York with his wife and two young children.",
+    "internalNote": "https://custom.cvent.com/950501273C0449BD95230EDB412910F7/files/8344102e01c645469b846a3fa63f2a33.png",
     "featured": false
   },
   {
@@ -51,6 +80,7 @@
     },
     "visibility": true,
     "biography": "Tara Cleary-Gaillard is the lead product marketing manager for LiveRamp’s Measurement and Optimization suite, including Signal Hub and Cross-Media Intelligence. She specializes in first-party data strategy, advertising measurement, and personalization. Her strength is making complex technology easy to understand and showing customers why it’s worth adopting.\r\n\r\nPreviously, at Epsilon and a CDP startup, Tara partnered with marketing teams at Fortune 500 brands across healthcare, finance, travel, and e-commerce to sharpen positioning, design and execute go-to-market strategies, and use data and AI to personalize customer experiences across channels. Before moving into tech, she spent more than 15 years in go-to-market roles as a marketing director, consultant, and sales director.\r\n\r\nTara holds an MBA and an MA in International Business and Affairs from the George Washington University and a BA in Psychology from Ithaca College. She speaks English and French. Outside of work, she loves visiting family in Canada, Scotland, and France or spending time with her pups, Bailey and Freckles.",
+    "internalNote": "https://custom.cvent.com/950501273C0449BD95230EDB412910F7/files/e1169b90a1034fc1832dafe82c3aa0ce.png",
     "featured": false
   },
   {
@@ -78,6 +108,7 @@
     },
     "visibility": true,
     "biography": "Throughout his 15-year tenure at Google, Connor has helped organizations of all sizes grow by using Google’s advertising solutions, spanning Search, Shopping, and YouTube. In his capacity as Commerce Business Development Manager, he specializes in facilitating connections between retailers and brands across Google Marketing Platforms, with a focus on Google’s DSP, Display & Video 360. Connor holds an economics degree from Middlebury College and is based in Google’s Cambridge, Massachusetts office.",
+    "internalNote": "https://custom.cvent.com/950501273C0449BD95230EDB412910F7/files/979c071ef4a34683bde6bd7c5f4ae675.png",
     "featured": false
   },
   {
@@ -98,9 +129,70 @@
       "id": "359373f4-1027-489e-88e3-029990d7e1f0",
       "name": "Speakers"
     },
-    "links": {},
+    "links": {
+      "profilePicture": {
+        "href": "https://custom.cvent.com/950501273C0449BD95230EDB412910F7/files/event/72b3e7b37fdb41b184cc3a2af7d892ba/f4c0364a5c6b40848a32e8e8c6345295.png"
+      }
+    },
     "visibility": true,
     "biography": "Enter your speaker biography below. Maximum 2500 characters.:\r\nZack has worked at the frontier of AI and now helps organizations put it to work every day. A philosopher and builder, he brings an independent perspective grounded in real-world experience and a personal conviction that the future we’re building matters. His keynotes help audiences understand the opportunities, confront the risks, and find their own agency in shaping what comes next.",
+    "internalNote": "https://custom.cvent.com/950501273C0449BD95230EDB412910F7/files/14834c7e5e8f420a9aebf1c7c382491b.png",
+    "featured": false
+  },
+  {
+    "id": "07f18ee4-546f-488c-8b1d-b762cd4a738f",
+    "order": 118,
+    "contact": {
+      "id": "b9d9d317-078a-40ae-8acc-b0f322758304"
+    },
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "firstName": "Sonam",
+    "lastName": "Katari",
+    "code": "SonamKatari;lr",
+    "company": "LiveRamp",
+    "title": "Principal Solutions Marketer",
+    "category": {
+      "id": "359373f4-1027-489e-88e3-029990d7e1f0",
+      "name": "Speakers"
+    },
+    "links": {
+      "profilePicture": {
+        "href": "https://custom.cvent.com/950501273C0449BD95230EDB412910F7/files/event/72b3e7b37fdb41b184cc3a2af7d892ba/4632dc897abd437187c84e18b8622f47.png"
+      }
+    },
+    "visibility": true,
+    "biography": "Sonam Katari is a go-to-market and commercialization leader with nearly two decades of experience at the intersection of marketing, data, and technology. As Principal Solutions Marketer at LiveRamp, she leads industry go-to-market strategy, with a focus on advancing how Travel & Hospitality, Automotive, and QSR brands leverage data collaboration to drive growth, unlock new revenue opportunities, and modernize media measurement. Her expertise spans both the brand and technology sides of the advertising ecosystem, bringing a commercial and customer-centric perspective to the evolving ad-tech landscape.",
+    "internalNote": "https://custom.cvent.com/950501273C0449BD95230EDB412910F7/files/e1169b90a1034fc1832dafe82c3aa0ce.png",
+    "featured": false
+  },
+  {
+    "id": "add942f1-105a-4389-ac11-cff859a06014",
+    "order": 119,
+    "contact": {
+      "id": "c109e2c0-3682-406e-8d7a-74eafe1e4236"
+    },
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "firstName": "Lauren",
+    "lastName": "Kaufman",
+    "code": "LaurenKaufman;lr",
+    "company": "LiveRamp",
+    "title": "Director of Product",
+    "category": {
+      "id": "359373f4-1027-489e-88e3-029990d7e1f0",
+      "name": "Speakers"
+    },
+    "links": {
+      "profilePicture": {
+        "href": "https://custom.cvent.com/950501273C0449BD95230EDB412910F7/files/event/72b3e7b37fdb41b184cc3a2af7d892ba/b28c22cfc1224d0bbaf6a1326919df31.png"
+      }
+    },
+    "visibility": true,
+    "biography": "Lauren Kaufman is Director of Product Incubation at LiveRamp, where she focuses on agentic orchestration and infrastructure. Over the past decade, she has developed expertise in privacy enhancing technologies and data collaboration in clean rooms at both LiveRamp and Habu.",
+    "internalNote": "https://custom.cvent.com/950501273C0449BD95230EDB412910F7/files/e1169b90a1034fc1832dafe82c3aa0ce.png",
     "featured": false
   },
   {
@@ -128,6 +220,35 @@
     },
     "visibility": true,
     "biography": "John leads go-to-market strategy for LiveRamp's identity products, helping enterprises turn consumer data into measurable results across marketing and advertising. With nearly two decades of experience in the space, he works with brands to connect customer data across channels while keeping privacy at the center. Today, he focuses on helping clients build cloud-based data strategies that enable more relevant consumer engagement without compromising trust.",
+    "internalNote": "https://custom.cvent.com/950501273C0449BD95230EDB412910F7/files/e1169b90a1034fc1832dafe82c3aa0ce.png",
+    "featured": false
+  },
+  {
+    "id": "b94055bf-f913-4c03-ad8d-bfdc9d71ac6e",
+    "order": 120,
+    "contact": {
+      "id": "f91ecd88-9a67-4aba-8d4b-80406ae01c63"
+    },
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "firstName": "Mike",
+    "lastName": "Sussman",
+    "code": "MikeSussman;ns",
+    "company": "Global Payments",
+    "title": "Head of Sales & Partnerships, Data Commercialization",
+    "category": {
+      "id": "359373f4-1027-489e-88e3-029990d7e1f0",
+      "name": "Speakers"
+    },
+    "links": {
+      "profilePicture": {
+        "href": "https://custom.cvent.com/950501273C0449BD95230EDB412910F7/files/event/72b3e7b37fdb41b184cc3a2af7d892ba/fbca4174099d437d9e8a4fd752e04615.jpg"
+      }
+    },
+    "visibility": true,
+    "biography": "Mike Sussman is a data commercialization and strategic partnerships executive with deep expertise at the intersection of data, technology, advertising, and commerce. Throughout his career, he has specialized in building and scaling data businesses, developing innovative commercial models, and forging strategic partnerships that unlock the value of data.\r\n\r\nAs Head of Sales & Partnerships for the Data Commercialization business at Worldpay, now part of Global Payments, Mike is focused on helping merchants maximize the value of their first-party transaction data beyond the traditional payments ecosystem. Through privacy-conscious data collaboration and connectivity, he works with merchants and technology partners to unlock new opportunities across customer insights and analytics, personalization, audience activation, and advertising measurement.\r\n\r\nPrior to Worldpay, Mike held leadership roles at AddThis, Oracle Data Cloud, SafeGraph, and Gridwise, where he built and grew emerging data-as-a-service (DaaS) businesses. His experience spans both high-growth technology companies and global enterprises, giving him a broad perspective on the evolution of the data economy and the opportunities that emerge through collaboration across the ecosystem.\r\n\r\nMike holds a B.S. in Business Administration from Georgetown University's McDonough School of Business, with concentrations in Management and Marketing, and also studied at the University of Oxford. He is based in Denver, Colorado.\r\n\r\nMike's RampUp fun fact is that he attended the very first RampUp in 2013 at the Computer History Museum in Mountain View, California, and has had a front-row seat to the evolution of the data collaboration industry ever since.",
+    "internalNote": "https://custom.cvent.com/950501273C0449BD95230EDB412910F7/files/45c07d81208140fb800ffee6240223a3.png",
     "featured": false
   },
   {
@@ -155,6 +276,7 @@
     },
     "visibility": true,
     "biography": "Sam leads product management for signals, addressability, and optimization at LiveRamp. Previously, he managed business development and partnerships for LiveRamp's addressability network and ATS, building integrations with the supply side of LiveRamp across publishers, programmatic platforms, header bidders, and adservers.",
+    "internalNote": "https://custom.cvent.com/950501273C0449BD95230EDB412910F7/files/e1169b90a1034fc1832dafe82c3aa0ce.png",
     "featured": false
   },
   {
@@ -182,6 +304,7 @@
     },
     "visibility": true,
     "biography": "Matthew Whitehead\r\nManager, Segmentation & Channel Activation | ALSAC/St. Jude Children's Research Hospital\r\n\r\nMatthew Whitehead is a digital marketing and audience strategy leader with more than a decade of experience connecting data, technology, and marketing to create meaningful customer experiences. As Manager of Segmentation & Channel Activation at ALSAC, the fundraising and awareness organization for St. Jude Children's Research Hospital, Matthew helps lead the organization's audience segmentation and activation strategy, focusing on unlocking the potential of first-party data, customer data platforms (CDPs), and integrated marketing technologies.\r\n\r\nThroughout his career, Matthew has specialized in bridging the gap between technical capabilities and business strategy. At ALSAC, he has helped expand the organization's use of first-party data from 25 million to 45 million profiles while streamlining audience operations and improving cross-channel activation capabilities.\r\n\r\nPreviously, Matthew held digital marketing and technology leadership roles at Vail Resorts, where he managed enterprise marketing technology platforms, developed audience strategies, and drove operational improvements across multiple brands.\r\n\r\nMatthew holds an MBA from the University of Colorado Denver and a bachelor's degree in Marketing from the University of Colorado Boulder. He is known for his collaborative leadership style and passion for problem-solving, he brings a practical perspective on leveraging data, technology, and teamwork to drive marketing innovation.",
+    "internalNote": "https://custom.cvent.com/950501273C0449BD95230EDB412910F7/files/9846ba50305148f0848451bd2021f4a2.png",
     "featured": false
   },
   {
@@ -209,6 +332,7 @@
     },
     "visibility": true,
     "biography": "Mark Williamson is AVP of Retail Media at Costco Wholesale, where he leads the strategic expansion of the retailer’s advertising ecosystem. A veteran of the commerce media industry, Mark brings a wealth of experience, having successfully built and scaled retail media programs at Sam’s Club, Ahold Delhaize USA, and Epsilon/CitrusAd before joining Costco in 2023.\r\n\r\nAt Costco, Mark and team are architecting a retail media platform fundamentally designed \"the Costco way.\" Under his leadership, the network prioritizes member trust, merchant alignment, and long-term value over short-term ad monetization. Mark is highly focused on leveraging omnichannel data to bridge the gap between digital discovery and physical warehouse sales, delivering a transparent, closed-loop platform that drives provable outcomes for brand partners and optimizes experiences for members.",
+    "internalNote": "https://custom.cvent.com/950501273C0449BD95230EDB412910F7/files/3c35e1ca4e6c49feabe49900d198eb0d.png",
     "featured": false
   }
 ]
