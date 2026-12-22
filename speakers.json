@@ -12,7 +12,7 @@
     "lastName": "Acker",
     "code": "AnneAcker;ns",
     "company": "LiveRamp",
-    "title": "SVP, US Field Sales",
+    "title": "SVP, US Sales and Partnerships",
     "category": {
       "id": "1bd6dc57-aad5-4525-b197-22b4fd4cc30b",
       "name": "Moderators"
@@ -55,6 +55,34 @@
     "featured": false
   },
   {
+    "id": "98b27197-849c-4b88-a88f-3a848c3ef720",
+    "order": 124,
+    "contact": {
+      "id": "237136ad-913e-42c9-aa0e-46c552c42812"
+    },
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "firstName": "Eric",
+    "lastName": "Andrews",
+    "code": "EricAndrews;lr",
+    "company": "LiveRamp",
+    "title": "Sr Director, CMN Products",
+    "category": {
+      "id": "359373f4-1027-489e-88e3-029990d7e1f0",
+      "name": "Speakers"
+    },
+    "links": {
+      "profilePicture": {
+        "href": "https://custom.cvent.com/950501273C0449BD95230EDB412910F7/files/event/72b3e7b37fdb41b184cc3a2af7d892ba/5b04570355df4446ae2ed5523e2d0877.jpeg"
+      }
+    },
+    "visibility": true,
+    "biography": "Eric Andrews leads product strategy for LiveRamp's Commerce Media Network (CMN) partners. He works with retail media and other commerce media networks to grow their businesses, and those of their partners and suppliers, by turning first-party data intelligence and audience and media activation into revenue.\r\n\r\nEric brings 15 years in adtech, including 4.5 years as a product leader at a leading retail media network. Today he delivers clean room products and integrated solutions across identity, activation and measurement that drive incremental growth for every partner.\r\n\r\nHis focus spans the full media network ecosystem, helping advertisers reach shoppers across retail sites, owned inventory and partner channels. He deploys scaled product solutions that help partners, whether marketers, media networks or non-advertising use cases, apply data responsibly to improve customer experience, marketing, measurement and collaboration.",
+    "internalNote": "https://custom.cvent.com/950501273C0449BD95230EDB412910F7/files/e1169b90a1034fc1832dafe82c3aa0ce.png",
+    "featured": false
+  },
+  {
     "id": "b8ab3d53-aa19-4313-9ef8-2f632bc0b4ec",
     "order": 86,
     "contact": {
@@ -80,6 +108,33 @@
     "visibility": true,
     "biography": "Alan Chapell is a privacy attorney and digital media policy consultant who advises companies, trade groups, and policymakers on how law shapes advertising technology. He is president of Chapell & Associates and chairs the board of the Network Advertising Initiative (NAI), a self-regulatory association for digital advertising.\r\n\r\nAlan also serves on multiple advisory boards across the adtech ecosystem. There he counsels founders and executives on data governance, consumer privacy, and competition issues as their products and business models scale. His board work shows him how regulatory pressure reaches platforms, publishers, measurement providers, and ad networks, and how each responds.\r\n\r\nThe U.S. Trustee's Office has appointed Alan to evaluate privacy issues in more than 30 major bankruptcies. In those cases, he examines whether a company's privacy promises hold up when its customer data becomes an asset of the estate. Policymakers around the world consult him as an expert resource on privacy, antitrust, and digital media.\r\n\r\nAlan hosts The Monopoly Report, a podcast on antitrust and competition in digital markets. He writes regularly and speaks at industry and policy events, where he turns legal and regulatory developments into practical guidance for business audiences.\r\n\r\nOutside the law, Alan is former touring  musician with eight studio albums and international tours to his credit. He currently lives in New York with his wife and two young children.",
     "internalNote": "https://custom.cvent.com/950501273C0449BD95230EDB412910F7/files/8344102e01c645469b846a3fa63f2a33.png",
+    "featured": false
+  },
+  {
+    "id": "0129da86-f3d3-4ddf-ba64-7435e2683df9",
+    "order": 123,
+    "contact": {
+      "id": "5b98bfe8-24f3-47b5-9b16-6dc2c4a28e1f"
+    },
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "firstName": "Nick",
+    "lastName": "Charrow",
+    "code": "NickCharrow;ns",
+    "company": "Princess Cruises",
+    "title": "Director, Media",
+    "category": {
+      "id": "359373f4-1027-489e-88e3-029990d7e1f0",
+      "name": "Speakers"
+    },
+    "links": {
+      "profilePicture": {
+        "href": "https://custom.cvent.com/950501273C0449BD95230EDB412910F7/files/event/72b3e7b37fdb41b184cc3a2af7d892ba/9dd0e8d2f0db41c29a8a83ac2524bed8.jpg"
+      }
+    },
+    "visibility": true,
+    "biography": "Nick Charrow leads media strategy, planning and investment at Princess Cruises, where he’s spent the past 11 years helping connect people with the possibilities of travel. With a background in photography and design, he brings both a creative and analytical perspective to marketing, bridging brand building and performance across an evolving media landscape. His work spans audience strategy, measurement, marketing technology and AI, with an ongoing curiosity about what’s next, what actually works and where there’s an opportunity to do things differently.",
     "featured": false
   },
   {
@@ -111,6 +166,34 @@
     "featured": false
   },
   {
+    "id": "0852991b-9b73-4a0c-8fba-01de2b78b53f",
+    "order": 125,
+    "contact": {
+      "id": "585b27b5-34aa-435c-9daf-b2d1afef4158"
+    },
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "firstName": "Lisa",
+    "lastName": "Cramer",
+    "code": "LisaCramer;lr",
+    "company": "LiveRamp",
+    "title": "Senior Director of Product",
+    "category": {
+      "id": "359373f4-1027-489e-88e3-029990d7e1f0",
+      "name": "Speakers"
+    },
+    "links": {
+      "profilePicture": {
+        "href": "https://custom.cvent.com/950501273C0449BD95230EDB412910F7/files/event/72b3e7b37fdb41b184cc3a2af7d892ba/25447a9c456e4832b1f0b72dd710068b.jpg"
+      }
+    },
+    "visibility": true,
+    "biography": "Lisa Cramer is Senior Director of Product at LiveRamp, where she leads product strategy and development focused on Identity Resolution. Her work spans LiveRamp’s Identity portfolio, with a focus on expanding access and configurability, enabling customers to leverage LiveRamp’s identity capabilities within their own environments and across LiveRamp’s suite of offerings.  Over the past eight years at LiveRamp, Lisa has held several product leadership roles, including leading the development and launch of LiveRamp capabilities natively within Snowflake, AWS, Databricks and Google Cloud Platform (GCP). She previously led LiveRamp’s Innovation team, responsible for identifying, developing and bringing new products to market across enterprise and customer data.\r\n\r\nPrior to joining LiveRamp, Lisa led Business Development for The Weather Company and held finance roles at NBCUniversal and in private equity. Lisa holds a bachelor’s degree from Kansas State University and an MBA from the University of Virginia. She lives in the San Francisco Bay Area with her husband and two daughters.",
+    "internalNote": "https://custom.cvent.com/950501273C0449BD95230EDB412910F7/files/e1169b90a1034fc1832dafe82c3aa0ce.png",
+    "featured": false
+  },
+  {
     "id": "38040d03-9751-4e89-9d85-5d0e5a0c5818",
     "order": 111,
     "contact": {
@@ -136,6 +219,28 @@
     "visibility": true,
     "biography": "Throughout his 15-year tenure at Google, Connor has helped organizations of all sizes grow by using Google’s advertising solutions, spanning Search, Shopping, and YouTube. In his capacity as Commerce Business Development Manager, he specializes in facilitating connections between retailers and brands across Google Marketing Platforms, with a focus on Google’s DSP, Display & Video 360. Connor holds an economics degree from Middlebury College and is based in Google’s Cambridge, Massachusetts office.",
     "internalNote": "https://custom.cvent.com/950501273C0449BD95230EDB412910F7/files/979c071ef4a34683bde6bd7c5f4ae675.png",
+    "featured": false
+  },
+  {
+    "id": "1ac94aec-e5d1-4e7f-8973-7b57ff19db4e",
+    "order": 122,
+    "contact": {
+      "id": "823581e0-d5df-4a84-bf38-c0fed168cd28"
+    },
+    "event": {
+      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
+    },
+    "firstName": "Elizabeth",
+    "lastName": "Hathaway",
+    "code": "ElizabethHathaway;ns",
+    "company": "Nestle Purina",
+    "title": "Audience & Data COE",
+    "category": {
+      "id": "359373f4-1027-489e-88e3-029990d7e1f0",
+      "name": "Speakers"
+    },
+    "links": {},
+    "visibility": true,
     "featured": false
   },
   {
