@@ -222,28 +222,6 @@
     "featured": false
   },
   {
-    "id": "1ac94aec-e5d1-4e7f-8973-7b57ff19db4e",
-    "order": 122,
-    "contact": {
-      "id": "823581e0-d5df-4a84-bf38-c0fed168cd28"
-    },
-    "event": {
-      "id": "72b3e7b3-7fdb-41b1-84cc-3a2af7d892ba"
-    },
-    "firstName": "Elizabeth",
-    "lastName": "Hathaway",
-    "code": "ElizabethHathaway;ns",
-    "company": "Nestle Purina",
-    "title": "Audience & Data COE",
-    "category": {
-      "id": "359373f4-1027-489e-88e3-029990d7e1f0",
-      "name": "Speakers"
-    },
-    "links": {},
-    "visibility": true,
-    "featured": false
-  },
-  {
     "id": "ed2ecf1e-3cae-4020-8d99-6fda7629dbb4",
     "order": 116,
     "contact": {
